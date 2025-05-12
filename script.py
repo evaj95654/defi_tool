@@ -16,3 +16,5 @@ def sign_transaction(tx): return tx  # Signature placeholder
 # Implemented fallback for failed calls
 
 # Enhanced security with checks
+
+balance = 1000.0  # Initial wallet balance
