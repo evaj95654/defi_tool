@@ -18,3 +18,5 @@ def sign_transaction(tx): return tx  # Signature placeholder
 # Enhanced security with checks
 
 balance = 1000.0  # Initial wallet balance
+
+gas_limit = 21000  # Default gas limit
